@@ -16,6 +16,8 @@ On macOS or Linux, use `python3 -m venv .venv`, `.venv/bin/python`, and `cp .env
 
 Set `DEEPSEEK_API_KEY` in `.env.local` for the default provider. The CLI gives existing shell settings precedence, then reads `.env.local` and `.env`. It also accepts `--provider openai` or `--provider anthropic` with the corresponding credentials and a tool-capable `--model`. The values in `.env.example` show the supported configuration. Set `--trace` to see tool calls, model call durations, and usage when supplied by the provider.
 
+The live demo flows were recorded with `deepseek-flash` using the pinned LangChain and LangGraph versions.
+
 ```powershell
 .\.venv\Scripts\python -m sudu_catalog --trace
 ```
