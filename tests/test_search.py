@@ -3,7 +3,7 @@
 import unittest
 
 from sudu_catalog.services.catalog import CatalogAdapter
-from sudu_catalog.services.search import HybridSearch, V1_CONFIG
+from sudu_catalog.services.search import HybridSearch, V1_CONFIG, V2_CONFIG
 
 
 class CatalogSearchTests(unittest.TestCase):
@@ -81,3 +81,28 @@ class CatalogSearchTests(unittest.TestCase):
         self.assertEqual(result["status"], "no_results")
         self.assertEqual(result["candidates"], [])
         self.assertIn("dimension", result["message"])
+
+    def test_default_v2_combines_aliases_and_keeps_the_confidence_gate(self):
+        search = HybridSearch(self.catalog)
+        self.assertEqual(search.config, V2_CONFIG)
+        query = "hard-hat with vents"
+        result = search.search(query)
+        self.assertEqual(result["status"], "needs_clarification")
+        self.assertEqual(result["decision_reason"], "below_selection_threshold")
+        self.assertIsNone(result["selected_product"])
+        self.assertEqual(
+            [(hit["id"], hit["components"]["domain_alias"]) for hit in result["ranking"]],
+            [("P-0049", 1.0), ("P-0051", 0.0), ("P-0048", 0.5)],
+        )
+        self.assertEqual(result["ranking"][0]["score"], V2_CONFIG.domain_alias_weight)
+        frozen = self.search.search(query)["ranking"][0]
+        self.assertEqual(frozen["id"], "P-0051")
+        self.assertNotIn("domain_alias", frozen["components"])
+
+    def test_v2_aliases_require_a_distinct_whole_phrase(self):
+        search = HybridSearch(self.catalog, config=V2_CONFIG)
+        for query, alias_score in (("coax cable", 1.0), ("coaxial cable", 0.0), ("precoax cable", 0.0)):
+            with self.subTest(query=query):
+                result = search.search(query)
+                coax = next(hit for hit in result["ranking"] if hit["id"] == "P-0016")
+                self.assertEqual(coax["components"]["domain_alias"], alias_score)
