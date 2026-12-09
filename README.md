@@ -1,62 +1,59 @@
-# Product Catalog — starter kit
+# Product Catalog Research Agent
 
-This repo gives you the data layer for the pre-task. You build the agent on top
-of it.
+Find catalog products by code, name, or specification. When two products match, choose from the catalog options. Add several products in one request and read back the stored quantities and total. Search and evaluation run locally against the 63 supplied records.
 
-**The task itself is on the brief you were sent.** This README covers only what
-is in the box.
+## Run the assistant
 
-```
-data/products.json     63 products, 10 categories
-catalog/service.py     the catalog backend your agent calls
-eval/queries.json      20 query -> expected product pairs, for section 5
-```
+Python 3.10 or 3.11 is recommended. Run these commands from the repository root.
 
-## The catalog service
-
-```python
-from catalog import CatalogService, ProductNotFound
-
-svc = CatalogService()
-
-svc.search("hex bolt")                        # ranked rows
-svc.search("cable", category="Cables & Wiring", limit=5, offset=0)
-await svc.search_async("cable")               # same, for async callers
-svc.get_product("P-0001")                     # one row, raises ProductNotFound
-svc.list_categories()                         # every category in the data
-svc.all_products()                            # the whole catalog
+```powershell
+py -3.10 -m venv .venv
+.\.venv\Scripts\python -m pip install -r requirements.txt
+Copy-Item .env.example .env.local
 ```
 
-`search()` ranks on name, code and description with simple keyword overlap.
-That is all it does. The hybrid scoring, confidence thresholds and
-disambiguation the task asks for are yours to build on top — do not expect this
-layer to do them for you.
+On macOS or Linux, use `python3 -m venv .venv`, `.venv/bin/python`, and `cp .env.example .env.local`.
 
-## Product schema
+Set `DEEPSEEK_API_KEY` in `.env.local` for the default provider. The CLI gives existing shell settings precedence, then reads `.env.local` and `.env`. It also accepts `--provider openai` or `--provider anthropic` with the corresponding credentials and a tool-capable `--model`. The values in `.env.example` show the supported configuration. Set `--trace` to see tool calls, model call durations, and usage when supplied by the provider.
 
-| field | notes |
+```powershell
+.\.venv\Scripts\python -m sudu_catalog --trace
+```
+
+Try these requests in one session.
+
+```text
+Add 5 Cable Gland PG16 and 3 FST-HB-M12X50 to my shortlist.
+The brass one.
+Add two more of the brass ones.
+Show my shortlist with product IDs, quantities and total.
+Add minus four more brass glands.
+Show my shortlist again.
+/exit
+```
+
+The two PG16 glands differ by material. The shortlist updates once both batch lines resolve. Expected totals are MYR 13.30 after the batch and MYR 16.40 after adding two more brass glands. A missing price is shown as unpriced and excluded from the known subtotal. The shortlist is scoped to the current CLI session.
+
+## Evaluate without provider credentials
+
+```powershell
+.\.venv\Scripts\python -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python -m pytest -q
+.\.venv\Scripts\python -m eval.run_eval --mode baseline
+.\.venv\Scripts\python -m eval.run_eval --mode v1
+.\.venv\Scripts\python -m eval.run_eval --mode v2
+```
+
+Use `--output path.json` to save a new replay. The [per-query comparison](eval/RESULTS.md) links to all three evidence files. The [write-up](WRITEUP.md) explains the scoring decision, starter behavior, and state safeguards. The [demo directory](demos/) contains the three recorded flows and the HyperFrames sources.
+
+## Code map
+
+| Path | Purpose |
 |---|---|
-| `id` | string, stable, the primary key |
-| `code` | the SKU as entered by the merchandising team |
-| `name` | the display name |
-| `category` | free text |
-| `description` | free text, length varies a lot |
-| `price` | number, or `null` |
-| `currency` | ISO code |
-| `uom` | unit of measure — `PCS`, `MTR`, `BOX`, `SET`, `ROL`, `PRS` |
-| `stock` | number, or `null` |
+| `sudu_catalog/services/` | Wrap the original catalog and rank eligible products using TF-IDF and lexical evidence. |
+| `sudu_catalog/state.py` | Keep pending choices and batches, and merge shortlisted quantities by product ID. |
+| `sudu_catalog/tools.py` | Expose the four required tools, validate choices and quantities, and enforce the tool response budget. |
+| `sudu_catalog/agent.py` | Configure the LangChain agent, prompt, middleware, and session checkpointer. |
+| `eval/` | Replay the supplied queries against the original keyword service and both hybrid configurations. |
 
-## Before you build on it
-
-This is a real catalog export and it is supplied as-is. **Treat
-`CatalogService` the way you would treat a third-party API you did not write
-and cannot patch:** verify that it does what its signature says before you build
-a feature on top of it, and say in your write-up what you verified and how.
-
-Do not edit `data/products.json` or `catalog/service.py`. If something in either
-one looks wrong to you, that is a finding — put it in the write-up.
-
-## Requirements
-
-Python 3.10+. The data layer itself has no third-party dependencies; add
-whatever your agent needs to your own `requirements.txt`.
+The original `catalog/`, `data/products.json`, and `eval/queries.json` are preserved from [SuDu’s starter revision](https://github.com/aseriousco/product-catalog-kit/tree/a9a321d4316b9fcbef8e023238067de81345c207).

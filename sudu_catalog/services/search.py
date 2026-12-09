@@ -34,6 +34,16 @@ _UNITS = {
 }
 _STOP_WORDS = frozenset("a an and by for i in me of please the to with x".split())
 _NO_MATCH = "No matching products. Try a product code, material, or dimension."
+_DOMAIN_ALIASES = tuple(
+    re.compile(r"\b(?:" + "|".join(forms) + r")\b")
+    for forms in (
+        ("hard hats?", "safety helmets?"),
+        ("vented", "vents?"),
+        ("door bells?", "doorbells?"),
+        ("tape measures?", "measuring tapes?"),
+        ("coax cables?", "coaxial cables?"),
+    )
+)
 
 
 def _text_key(text: str) -> str:
@@ -63,6 +73,11 @@ def _compact(text: str) -> str:
     return "".join(character for character in _text_key(text) if character.isalnum())
 
 
+def _alias_forms(text: str) -> dict[re.Pattern[str], set[str]]:
+    text = " ".join(_text_key(text).replace("-", " ").split())
+    return {concept: set(forms) for concept in _DOMAIN_ALIASES if (forms := concept.findall(text))}
+
+
 @dataclass(frozen=True)
 class SearchConfig:
     version: str = "v1"
@@ -79,6 +94,15 @@ class SearchConfig:
 
 
 V1_CONFIG = SearchConfig()
+
+
+@dataclass(frozen=True)
+class _AliasSearchConfig(SearchConfig):
+    version: str = "v2"
+    domain_alias_weight: float = 0.30
+
+
+V2_CONFIG = _AliasSearchConfig()
 
 
 @dataclass(frozen=True)
@@ -119,11 +143,15 @@ class _Product:
 
 
 class HybridSearch:
-    def __init__(self, catalog: CatalogAdapter, config: SearchConfig = V1_CONFIG):
+    def __init__(self, catalog: CatalogAdapter, config: SearchConfig = V2_CONFIG):
         self._catalog = catalog
         self.config = config
         self._products = [_Product.from_row(row) for row in catalog.all_products()]
         self._name_counts = Counter(product.name_key for product in self._products)
+        self._product_aliases = (
+            {product.id: _alias_forms(product.document) for product in self._products}
+            if isinstance(config, _AliasSearchConfig) else {}
+        )
         self._vectorizer = TfidfVectorizer(
             tokenizer=_tokens,
             token_pattern=None,
@@ -148,6 +176,7 @@ class HybridSearch:
         similarities = (self._matrix @ vector.T).toarray().ravel()
         count = len(query_tokens)
         config = self.config
+        query_aliases = _alias_forms(query) if isinstance(config, _AliasSearchConfig) else {}
         ranked = []
         for product, similarity in zip(self._products, similarities, strict=True):
             if category_key is not None and product.category != category_key:
@@ -162,6 +191,13 @@ class HybridSearch:
                 "exact_code": float(compact_query == product.code_key),
                 "exact_id": float(query_key == _text_key(product.id)),
             }
+            if isinstance(config, _AliasSearchConfig):
+                product_aliases = self._product_aliases[product.id]
+                raw["domain_alias"] = sum(
+                    forms.isdisjoint(product_aliases[concept])
+                    for concept, forms in query_aliases.items()
+                    if concept in product_aliases
+                ) / max(1, len(query_aliases))
             score = sum(value * getattr(config, f"{key}_weight") for key, value in raw.items())
             if score < config.candidate_floor:
                 continue
