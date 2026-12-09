@@ -1,0 +1,1992 @@
+{
+  "mode": "v1",
+  "sha256": {
+    "catalog/service.py": "1142959800d7f015db721505770db2dbb8e59cd422cea52d8b5edba15459e734",
+    "data/products.json": "9ca80e1e5c48bff839866b343a9400f66f459ae2481be95f865cb787fa2cbde1",
+    "eval/queries.json": "cb54994c9569b52b6e97a3aa3df9f58d5873fde0a37477b156586158effe3ea0"
+  },
+  "scikit_learn": "1.7.2",
+  "config": {
+    "version": "v1",
+    "tfidf_weight": 0.45,
+    "name_overlap_weight": 0.3,
+    "code_overlap_weight": 0.1,
+    "token_overlap_weight": 0.2,
+    "exact_name_weight": 0.55,
+    "exact_code_weight": 0.95,
+    "exact_id_weight": 1.2,
+    "candidate_floor": 0.15,
+    "selection_threshold": 0.53,
+    "selection_margin": 0.11
+  },
+  "category_filter": {
+    "query": "cable",
+    "requested_category": "Fasteners",
+    "status": "no_results",
+    "returned_ids": []
+  },
+  "summary": {
+    "queries": 20,
+    "top1_correct": 13,
+    "top5_correct": 13,
+    "decisions": {
+      "needs_clarification": 4,
+      "no_results": 5,
+      "selected": 11
+    },
+    "selected_correctly": 11
+  },
+  "predictions": [
+    {
+      "query": "hex bolt m12 50",
+      "expected_id": "P-0001",
+      "top1_id": "P-0001",
+      "top5_ids": [
+        "P-0001",
+        "P-0002",
+        "P-0009",
+        "P-0003",
+        "P-0004"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0001",
+        "P-0002",
+        "P-0009",
+        "P-0003",
+        "P-0004",
+        "P-0005",
+        "P-0006"
+      ],
+      "status": "needs_clarification",
+      "decision_reason": "insufficient_lead",
+      "selected_id": null,
+      "ranking": [
+        {
+          "id": "P-0001",
+          "code": "FST-HB-M12X50",
+          "name": "Hex Bolt M12 x 50mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt",
+          "score": 0.77834657,
+          "components": {
+            "tfidf": 0.48521459,
+            "name_overlap": 1.0,
+            "code_overlap": 0.6,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "50",
+            "bolt",
+            "hex",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0002",
+          "code": "FST-HB-M12X50-HD",
+          "name": "Hex Bolt M12 x 50mm HD",
+          "label": "Hot-dip galvanised heavy-duty hexagon head bolt for outdoor structural use.",
+          "score": 0.74641814,
+          "components": {
+            "tfidf": 0.41426254,
+            "name_overlap": 1.0,
+            "code_overlap": 0.6,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "50",
+            "bolt",
+            "hex",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0009",
+          "code": "FST-HB-M16X80",
+          "name": "Hex Bolt M16 x 80mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt for heavy bracketry.",
+          "score": 0.42850865,
+          "components": {
+            "tfidf": 0.24113033,
+            "name_overlap": 0.6,
+            "code_overlap": 0.2,
+            "token_overlap": 0.6,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "bolt",
+            "hex",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0003",
+          "code": "FST-HB-M10X40",
+          "name": "Hex Bolt M10 x 40mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt",
+          "score": 0.42532839,
+          "components": {
+            "tfidf": 0.23406308,
+            "name_overlap": 0.6,
+            "code_overlap": 0.2,
+            "token_overlap": 0.6,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "bolt",
+            "hex",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0004",
+          "code": "FST-HN-M12",
+          "name": "Hex Nut M12",
+          "label": "Grade 8 zinc-plated hexagon nut to suit M12 coarse thread.",
+          "score": 0.42162639,
+          "components": {
+            "tfidf": 0.18139197,
+            "name_overlap": 0.6,
+            "code_overlap": 0.4,
+            "token_overlap": 0.6,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "hex",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0005",
+          "code": "FST-WS-M12",
+          "name": "Flat Washer M12",
+          "label": "Zinc-plated flat washer",
+          "score": 0.30508785,
+          "components": {
+            "tfidf": 0.14463967,
+            "name_overlap": 0.4,
+            "code_overlap": 0.4,
+            "token_overlap": 0.4,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0006",
+          "code": "FST-SS-M8X25",
+          "name": "Socket Screw M8 x 25mm",
+          "label": "Black oxide socket cap head screw",
+          "score": 0.19220023,
+          "components": {
+            "tfidf": 0.07155606,
+            "name_overlap": 0.2,
+            "code_overlap": 0.2,
+            "token_overlap": 0.4,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "hex",
+            "m"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "FST-HB-M12X50",
+      "expected_id": "P-0001",
+      "top1_id": "P-0001",
+      "top5_ids": [
+        "P-0001",
+        "P-0002",
+        "P-0005",
+        "P-0004",
+        "P-0009"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0001",
+        "P-0002",
+        "P-0005",
+        "P-0004",
+        "P-0009",
+        "P-0003",
+        "P-0006"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0001",
+      "ranking": [
+        {
+          "id": "P-0001",
+          "code": "FST-HB-M12X50",
+          "name": "Hex Bolt M12 x 50mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt",
+          "score": 1.64742701,
+          "components": {
+            "tfidf": 0.48317113,
+            "name_overlap": 0.6,
+            "code_overlap": 1.0,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 1.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "50",
+            "fst",
+            "hb",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0002",
+          "code": "FST-HB-M12X50-HD",
+          "name": "Hex Bolt M12 x 50mm HD",
+          "label": "Hot-dip galvanised heavy-duty hexagon head bolt for outdoor structural use.",
+          "score": 0.66563305,
+          "components": {
+            "tfidf": 0.41251788,
+            "name_overlap": 0.6,
+            "code_overlap": 1.0,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "50",
+            "fst",
+            "hb",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0005",
+          "code": "FST-WS-M12",
+          "name": "Flat Washer M12",
+          "label": "Zinc-plated flat washer",
+          "score": 0.38317253,
+          "components": {
+            "tfidf": 0.18482784,
+            "name_overlap": 0.4,
+            "code_overlap": 0.6,
+            "token_overlap": 0.6,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "fst",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0004",
+          "code": "FST-HN-M12",
+          "name": "Hex Nut M12",
+          "label": "Grade 8 zinc-plated hexagon nut to suit M12 coarse thread.",
+          "score": 0.37756469,
+          "components": {
+            "tfidf": 0.17236597,
+            "name_overlap": 0.4,
+            "code_overlap": 0.6,
+            "token_overlap": 0.6,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "fst",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0009",
+          "code": "FST-HB-M16X80",
+          "name": "Hex Bolt M16 x 80mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt for heavy bracketry.",
+          "score": 0.34710476,
+          "components": {
+            "tfidf": 0.23801058,
+            "name_overlap": 0.2,
+            "code_overlap": 0.6,
+            "token_overlap": 0.6,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "fst",
+            "hb",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0003",
+          "code": "FST-HB-M10X40",
+          "name": "Hex Bolt M10 x 40mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt",
+          "score": 0.34396565,
+          "components": {
+            "tfidf": 0.23103477,
+            "name_overlap": 0.2,
+            "code_overlap": 0.6,
+            "token_overlap": 0.6,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "fst",
+            "hb",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0006",
+          "code": "FST-SS-M8X25",
+          "name": "Socket Screw M8 x 25mm",
+          "label": "Black oxide socket cap head screw",
+          "score": 0.20804974,
+          "components": {
+            "tfidf": 0.06233274,
+            "name_overlap": 0.2,
+            "code_overlap": 0.4,
+            "token_overlap": 0.4,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "fst",
+            "m"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "18 watt led panel",
+      "expected_id": "P-0032",
+      "top1_id": "P-0032",
+      "top5_ids": [
+        "P-0032",
+        "P-0033",
+        "P-0044",
+        "P-0047"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0032",
+        "P-0033",
+        "P-0044",
+        "P-0047"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0032",
+      "ranking": [
+        {
+          "id": "P-0032",
+          "code": "LMP-LED-18W",
+          "name": "LED Panel Light 18W",
+          "label": "Recessed square LED panel",
+          "score": 0.78174261,
+          "components": {
+            "tfidf": 0.45942802,
+            "name_overlap": 1.0,
+            "code_overlap": 0.75,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "18",
+            "led",
+            "panel",
+            "w"
+          ]
+        },
+        {
+          "id": "P-0033",
+          "code": "LMP-LED-36W",
+          "name": "LED Panel Light 36W",
+          "label": "Recessed square LED panel",
+          "score": 0.55520414,
+          "components": {
+            "tfidf": 0.28934253,
+            "name_overlap": 0.75,
+            "code_overlap": 0.5,
+            "token_overlap": 0.75,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "led",
+            "panel",
+            "w"
+          ]
+        },
+        {
+          "id": "P-0044",
+          "code": "PT-DRL-18V",
+          "name": "Cordless Drill 18V",
+          "label": "Brushless cordless drill driver",
+          "score": 0.18093559,
+          "components": {
+            "tfidf": 0.06874576,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "18"
+          ]
+        },
+        {
+          "id": "P-0047",
+          "code": "PT-DRL-18V-KIT",
+          "name": "Cordless Drill 18V Kit",
+          "label": "Cordless drill kit with two 4.0Ah batteries",
+          "score": 0.17991408,
+          "components": {
+            "tfidf": 0.06647574,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "heavy duty galvanised hex bolt m12",
+      "expected_id": "P-0002",
+      "top1_id": "P-0002",
+      "top5_ids": [
+        "P-0002",
+        "P-0001",
+        "P-0009",
+        "P-0003",
+        "P-0004"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0002",
+        "P-0001",
+        "P-0009",
+        "P-0003",
+        "P-0004",
+        "P-0005"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0002",
+      "ranking": [
+        {
+          "id": "P-0002",
+          "code": "FST-HB-M12X50-HD",
+          "name": "Hex Bolt M12 x 50mm HD",
+          "label": "Hot-dip galvanised heavy-duty hexagon head bolt for outdoor structural use.",
+          "score": 0.62246134,
+          "components": {
+            "tfidf": 0.49435853,
+            "name_overlap": 0.57142857,
+            "code_overlap": 0.28571429,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "bolt",
+            "duty",
+            "galvanised",
+            "heavy",
+            "hex",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0001",
+          "code": "FST-HB-M12X50",
+          "name": "Hex Bolt M12 x 50mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt",
+          "score": 0.444981,
+          "components": {
+            "tfidf": 0.29043398,
+            "name_overlap": 0.57142857,
+            "code_overlap": 0.28571429,
+            "token_overlap": 0.57142857,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "bolt",
+            "hex",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0009",
+          "code": "FST-HB-M16X80",
+          "name": "Hex Bolt M16 x 80mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt for heavy bracketry.",
+          "score": 0.3764269,
+          "components": {
+            "tfidf": 0.26507564,
+            "name_overlap": 0.42857143,
+            "code_overlap": 0.14285714,
+            "token_overlap": 0.57142857,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "bolt",
+            "heavy",
+            "hex",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0003",
+          "code": "FST-HB-M10X40",
+          "name": "Hex Bolt M10 x 40mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt",
+          "score": 0.3168345,
+          "components": {
+            "tfidf": 0.19614017,
+            "name_overlap": 0.42857143,
+            "code_overlap": 0.14285714,
+            "token_overlap": 0.42857143,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "bolt",
+            "hex",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0004",
+          "code": "FST-HN-M12",
+          "name": "Hex Nut M12",
+          "label": "Grade 8 zinc-plated hexagon nut to suit M12 coarse thread.",
+          "score": 0.31125842,
+          "components": {
+            "tfidf": 0.15200284,
+            "name_overlap": 0.42857143,
+            "code_overlap": 0.28571429,
+            "token_overlap": 0.42857143,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "hex",
+            "m"
+          ]
+        },
+        {
+          "id": "P-0005",
+          "code": "FST-WS-M12",
+          "name": "Flat Washer M12",
+          "label": "Zinc-plated flat washer",
+          "score": 0.22597088,
+          "components": {
+            "tfidf": 0.12120514,
+            "name_overlap": 0.28571429,
+            "code_overlap": 0.28571429,
+            "token_overlap": 0.28571429,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "12",
+            "m"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "CBL-PVC-25",
+      "expected_id": "P-0011",
+      "top1_id": "P-0011",
+      "top5_ids": [
+        "P-0011",
+        "P-0012",
+        "P-0058",
+        "P-0020",
+        "P-0059"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0011",
+        "P-0012",
+        "P-0058",
+        "P-0020",
+        "P-0059",
+        "P-0010",
+        "P-0021",
+        "P-0057",
+        "P-0006",
+        "P-0014"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0011",
+      "ranking": [
+        {
+          "id": "P-0011",
+          "code": "CBL-PVC-25 ",
+          "name": "PVC Cable 2.5mm",
+          "label": "Single core PVC insulated copper cable",
+          "score": 1.50937728,
+          "components": {
+            "tfidf": 0.35417174,
+            "name_overlap": 0.33333333,
+            "code_overlap": 1.0,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 1.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "25",
+            "cbl",
+            "pvc"
+          ]
+        },
+        {
+          "id": "P-0012",
+          "code": "CBL-PVC-25-TE",
+          "name": "PVC Cable 2.5mm Twin Earth",
+          "label": "Twin and earth flat PVC cable",
+          "score": 0.54843909,
+          "components": {
+            "tfidf": 0.32986464,
+            "name_overlap": 0.33333333,
+            "code_overlap": 1.0,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "25",
+            "cbl",
+            "pvc"
+          ]
+        },
+        {
+          "id": "P-0058",
+          "code": "PLB-PIP-PVC-25",
+          "name": "PVC Pipe 25mm x 3m",
+          "label": "Rigid PVC pressure pipe",
+          "score": 0.48672518,
+          "components": {
+            "tfidf": 0.19272263,
+            "name_overlap": 0.66666667,
+            "code_overlap": 0.66666667,
+            "token_overlap": 0.66666667,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "25",
+            "pvc"
+          ]
+        },
+        {
+          "id": "P-0020",
+          "code": "CBL-TRK-25X16",
+          "name": "Cable Trunking 25 x 16mm",
+          "label": "Self-adhesive PVC cable trunking with clip-on lid",
+          "score": 0.43023105,
+          "components": {
+            "tfidf": 0.14125418,
+            "name_overlap": 0.33333333,
+            "code_overlap": 0.66666667,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "25",
+            "cbl",
+            "pvc"
+          ]
+        },
+        {
+          "id": "P-0059",
+          "code": "PLB-ELB-25",
+          "name": "PVC Elbow 25mm",
+          "label": "Solvent weld PVC elbow",
+          "score": 0.42201266,
+          "components": {
+            "tfidf": 0.12299109,
+            "name_overlap": 0.66666667,
+            "code_overlap": 0.33333333,
+            "token_overlap": 0.66666667,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "25",
+            "pvc"
+          ]
+        },
+        {
+          "id": "P-0010",
+          "code": "CBL-PVC-15",
+          "name": "PVC Cable 1.5mm",
+          "label": "Single core PVC insulated copper cable",
+          "score": 0.38684002,
+          "components": {
+            "tfidf": 0.19297782,
+            "name_overlap": 0.33333333,
+            "code_overlap": 0.66666667,
+            "token_overlap": 0.66666667,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "cbl",
+            "pvc"
+          ]
+        },
+        {
+          "id": "P-0021",
+          "code": "CBL-LUG-25",
+          "name": "Cable Lug 2.5mm",
+          "label": "Tinned copper ring terminal lug to suit 2.5 sq mm cable.",
+          "score": 0.24318098,
+          "components": {
+            "tfidf": 0.09595774,
+            "name_overlap": 0.0,
+            "code_overlap": 0.66666667,
+            "token_overlap": 0.66666667,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "25",
+            "cbl"
+          ]
+        },
+        {
+          "id": "P-0057",
+          "code": "ADH-TAPE-PVC",
+          "name": "PVC Insulation Tape",
+          "label": "Flame retardant PVC electrical insulation tape",
+          "score": 0.22499707,
+          "components": {
+            "tfidf": 0.05554906,
+            "name_overlap": 0.33333333,
+            "code_overlap": 0.33333333,
+            "token_overlap": 0.33333333,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "pvc"
+          ]
+        },
+        {
+          "id": "P-0006",
+          "code": "FST-SS-M8X25",
+          "name": "Socket Screw M8 x 25mm",
+          "label": "Black oxide socket cap head screw",
+          "score": 0.22318979,
+          "components": {
+            "tfidf": 0.05153287,
+            "name_overlap": 0.33333333,
+            "code_overlap": 0.33333333,
+            "token_overlap": 0.33333333,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "25"
+          ]
+        },
+        {
+          "id": "P-0014",
+          "code": "CBL-FLX-075",
+          "name": "Flexible Cable 0.75mm",
+          "label": "Multi-strand flexible PVC cable for appliance and panel wiring.",
+          "score": 0.21082843,
+          "components": {
+            "tfidf": 0.09813725,
+            "name_overlap": 0.0,
+            "code_overlap": 0.33333333,
+            "token_overlap": 0.66666667,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "cbl",
+            "pvc"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "mcb 63 amp c curve",
+      "expected_id": "P-0024",
+      "top1_id": "P-0024",
+      "top5_ids": [
+        "P-0024",
+        "P-0023",
+        "P-0025",
+        "P-0028"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0024",
+        "P-0023",
+        "P-0025",
+        "P-0028"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0024",
+      "ranking": [
+        {
+          "id": "P-0024",
+          "code": "MCB\u201363A\u2013C",
+          "name": "MCB 63A Curve C",
+          "label": "Single pole miniature circuit breaker",
+          "score": 0.80645787,
+          "components": {
+            "tfidf": 0.50323972,
+            "name_overlap": 1.0,
+            "code_overlap": 0.8,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "63",
+            "a",
+            "c",
+            "curve",
+            "mcb"
+          ]
+        },
+        {
+          "id": "P-0023",
+          "code": "MCB-63A-C",
+          "name": "MCB 63A",
+          "label": "Single pole miniature circuit breaker",
+          "score": 0.62187374,
+          "components": {
+            "tfidf": 0.4486083,
+            "name_overlap": 0.6,
+            "code_overlap": 0.8,
+            "token_overlap": 0.8,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "63",
+            "a",
+            "c",
+            "mcb"
+          ]
+        },
+        {
+          "id": "P-0025",
+          "code": "MCB-32A-B",
+          "name": "MCB 32A Curve B",
+          "label": "Single pole miniature circuit breaker",
+          "score": 0.41568194,
+          "components": {
+            "tfidf": 0.16818209,
+            "name_overlap": 0.6,
+            "code_overlap": 0.4,
+            "token_overlap": 0.6,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "a",
+            "curve",
+            "mcb"
+          ]
+        },
+        {
+          "id": "P-0028",
+          "code": "DB-8W-SPN",
+          "name": "Distribution Board 8 Way SPN",
+          "label": "Eight way single phase and neutral distribution board",
+          "score": 0.32955921,
+          "components": {
+            "tfidf": 0.28790935,
+            "name_overlap": 0.0,
+            "code_overlap": 0.0,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "63",
+            "a",
+            "c",
+            "curve",
+            "mcb"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "armoured cable 6mm",
+      "expected_id": "P-0022",
+      "top1_id": "P-0022",
+      "top5_ids": [
+        "P-0022",
+        "P-0013",
+        "P-0015",
+        "P-0016",
+        "P-0011"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0022",
+        "P-0013",
+        "P-0015",
+        "P-0016",
+        "P-0011",
+        "P-0019",
+        "P-0021",
+        "P-0010",
+        "P-0014",
+        "P-0012",
+        "P-0020"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0022",
+      "ranking": [
+        {
+          "id": "P-0022",
+          "code": "CBL-ARM-60",
+          "name": "Armoured Cable 6.0mm",
+          "label": "Steel wire armoured XLPE cable",
+          "score": 0.70538717,
+          "components": {
+            "tfidf": 0.45641593,
+            "name_overlap": 1.0,
+            "code_overlap": 0.0,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "6",
+            "armoured",
+            "cable",
+            "mm"
+          ]
+        },
+        {
+          "id": "P-0013",
+          "code": "CBL-ARM-40",
+          "name": "Armoured Cable 4.0mm",
+          "label": "Steel wire armoured XLPE cable",
+          "score": 0.469202,
+          "components": {
+            "tfidf": 0.20933778,
+            "name_overlap": 0.75,
+            "code_overlap": 0.0,
+            "token_overlap": 0.75,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "armoured",
+            "cable",
+            "mm"
+          ]
+        },
+        {
+          "id": "P-0015",
+          "code": "CBL-CAT6-305",
+          "name": "Cat6 Network Cable 305m Box",
+          "label": "UTP Cat6 solid copper network cable",
+          "score": 0.31194534,
+          "components": {
+            "tfidf": 0.08210075,
+            "name_overlap": 0.5,
+            "code_overlap": 0.25,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "6",
+            "cable"
+          ]
+        },
+        {
+          "id": "P-0016",
+          "code": "CBL-COAX-RG6",
+          "name": "Coaxial Cable RG6",
+          "label": "75 ohm coaxial cable with foil and braid screen for satellite runs.",
+          "score": 0.31163871,
+          "components": {
+            "tfidf": 0.08141935,
+            "name_overlap": 0.5,
+            "code_overlap": 0.25,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "6",
+            "cable"
+          ]
+        },
+        {
+          "id": "P-0011",
+          "code": "CBL-PVC-25 ",
+          "name": "PVC Cable 2.5mm",
+          "label": "Single core PVC insulated copper cable",
+          "score": 0.27214948,
+          "components": {
+            "tfidf": 0.04922106,
+            "name_overlap": 0.5,
+            "code_overlap": 0.0,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "cable",
+            "mm"
+          ]
+        },
+        {
+          "id": "P-0019",
+          "code": "CBL-TIE-200",
+          "name": "Cable Tie 200mm",
+          "label": "Nylon 66 self-locking cable tie",
+          "score": 0.27179639,
+          "components": {
+            "tfidf": 0.04843642,
+            "name_overlap": 0.5,
+            "code_overlap": 0.0,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "cable",
+            "mm"
+          ]
+        },
+        {
+          "id": "P-0021",
+          "code": "CBL-LUG-25",
+          "name": "Cable Lug 2.5mm",
+          "label": "Tinned copper ring terminal lug to suit 2.5 sq mm cable.",
+          "score": 0.27140352,
+          "components": {
+            "tfidf": 0.04756338,
+            "name_overlap": 0.5,
+            "code_overlap": 0.0,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "cable",
+            "mm"
+          ]
+        },
+        {
+          "id": "P-0010",
+          "code": "CBL-PVC-15",
+          "name": "PVC Cable 1.5mm",
+          "label": "Single core PVC insulated copper cable",
+          "score": 0.27127458,
+          "components": {
+            "tfidf": 0.04727684,
+            "name_overlap": 0.5,
+            "code_overlap": 0.0,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "cable",
+            "mm"
+          ]
+        },
+        {
+          "id": "P-0014",
+          "code": "CBL-FLX-075",
+          "name": "Flexible Cable 0.75mm",
+          "label": "Multi-strand flexible PVC cable for appliance and panel wiring.",
+          "score": 0.27100228,
+          "components": {
+            "tfidf": 0.04667174,
+            "name_overlap": 0.5,
+            "code_overlap": 0.0,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "cable",
+            "mm"
+          ]
+        },
+        {
+          "id": "P-0012",
+          "code": "CBL-PVC-25-TE",
+          "name": "PVC Cable 2.5mm Twin Earth",
+          "label": "Twin and earth flat PVC cable",
+          "score": 0.27062934,
+          "components": {
+            "tfidf": 0.04584298,
+            "name_overlap": 0.5,
+            "code_overlap": 0.0,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "cable",
+            "mm"
+          ]
+        },
+        {
+          "id": "P-0020",
+          "code": "CBL-TRK-25X16",
+          "name": "Cable Trunking 25 x 16mm",
+          "label": "Self-adhesive PVC cable trunking with clip-on lid",
+          "score": 0.26963547,
+          "components": {
+            "tfidf": 0.04363439,
+            "name_overlap": 0.5,
+            "code_overlap": 0.0,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "cable",
+            "mm"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "brass cable gland pg16",
+      "expected_id": "P-0018",
+      "top1_id": "P-0018",
+      "top5_ids": [
+        "P-0018",
+        "P-0017",
+        "P-0020"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0018",
+        "P-0017",
+        "P-0020"
+      ],
+      "status": "needs_clarification",
+      "decision_reason": "insufficient_lead",
+      "selected_id": null,
+      "ranking": [
+        {
+          "id": "P-0018",
+          "code": "CBL-GLD-PG16-BR",
+          "name": "Cable Gland PG16",
+          "label": "Brass cable gland",
+          "score": 0.73032438,
+          "components": {
+            "tfidf": 0.5562764,
+            "name_overlap": 0.8,
+            "code_overlap": 0.4,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "16",
+            "brass",
+            "cable",
+            "gland",
+            "pg"
+          ]
+        },
+        {
+          "id": "P-0017",
+          "code": "CBL-GLD-PG16",
+          "name": "Cable Gland PG16",
+          "label": "Nylon cable gland",
+          "score": 0.62411876,
+          "components": {
+            "tfidf": 0.40915279,
+            "name_overlap": 0.8,
+            "code_overlap": 0.4,
+            "token_overlap": 0.8,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "16",
+            "cable",
+            "gland",
+            "pg"
+          ]
+        },
+        {
+          "id": "P-0020",
+          "code": "CBL-TRK-25X16",
+          "name": "Cable Trunking 25 x 16mm",
+          "label": "Self-adhesive PVC cable trunking with clip-on lid",
+          "score": 0.24997814,
+          "components": {
+            "tfidf": 0.06661809,
+            "name_overlap": 0.4,
+            "code_overlap": 0.2,
+            "token_overlap": 0.4,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "16",
+            "cable"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "TORQMAX",
+      "expected_id": "P-0043",
+      "top1_id": "P-0043",
+      "top5_ids": [
+        "P-0043",
+        "P-0042"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0043",
+        "P-0042"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0043",
+      "ranking": [
+        {
+          "id": "P-0043",
+          "code": "TORQMAX",
+          "name": "Torque Wrench 1/2 inch Drive 40-210Nm",
+          "label": "Click-type torque wrench",
+          "score": 1.33136928,
+          "components": {
+            "tfidf": 0.18082063,
+            "name_overlap": 0.0,
+            "code_overlap": 1.0,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 1.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "torqmax"
+          ]
+        },
+        {
+          "id": "P-0042",
+          "code": "HT-TQW-BRAND",
+          "name": "TORQMAX",
+          "label": "Brand listing carried over from the legacy catalogue",
+          "score": 1.13327574,
+          "components": {
+            "tfidf": 0.18505721,
+            "name_overlap": 1.0,
+            "code_overlap": 0.0,
+            "token_overlap": 1.0,
+            "exact_name": 1.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "torqmax"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "wd40",
+      "expected_id": "P-0055",
+      "top1_id": "P-0055",
+      "top5_ids": [
+        "P-0055",
+        "P-0003",
+        "P-0026",
+        "P-0029",
+        "P-0043"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0055",
+        "P-0003",
+        "P-0026",
+        "P-0029",
+        "P-0043",
+        "P-0013"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0055",
+      "ranking": [
+        {
+          "id": "P-0055",
+          "code": "Multi Purpose Lubricant Spray",
+          "name": "WD-40/400ML",
+          "label": "Penetrating lubricant and water displacer",
+          "score": 0.64610002,
+          "components": {
+            "tfidf": 0.3246667,
+            "name_overlap": 1.0,
+            "code_overlap": 0.0,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "40",
+            "wd"
+          ]
+        },
+        {
+          "id": "P-0003",
+          "code": "FST-HB-M10X40",
+          "name": "Hex Bolt M10 x 40mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt",
+          "score": 0.33009874,
+          "components": {
+            "tfidf": 0.06688608,
+            "name_overlap": 0.5,
+            "code_overlap": 0.5,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "40"
+          ]
+        },
+        {
+          "id": "P-0026",
+          "code": "RCB-40A-30MA",
+          "name": "RCCB 40A 30mA",
+          "label": "Double pole residual current circuit breaker",
+          "score": 0.32979315,
+          "components": {
+            "tfidf": 0.06620701,
+            "name_overlap": 0.5,
+            "code_overlap": 0.5,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "40"
+          ]
+        },
+        {
+          "id": "P-0029",
+          "code": "SPD-T2-40KA",
+          "name": "Surge Protection Device Type 2 40kA",
+          "label": "Type 2 surge arrester for distribution boards",
+          "score": 0.32727035,
+          "components": {
+            "tfidf": 0.06060077,
+            "name_overlap": 0.5,
+            "code_overlap": 0.5,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "40"
+          ]
+        },
+        {
+          "id": "P-0043",
+          "code": "TORQMAX",
+          "name": "Torque Wrench 1/2 inch Drive 40-210Nm",
+          "label": "Click-type torque wrench",
+          "score": 0.27919643,
+          "components": {
+            "tfidf": 0.06488095,
+            "name_overlap": 0.5,
+            "code_overlap": 0.0,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "40"
+          ]
+        },
+        {
+          "id": "P-0013",
+          "code": "CBL-ARM-40",
+          "name": "Armoured Cable 4.0mm",
+          "label": "Steel wire armoured XLPE cable",
+          "score": 0.18117267,
+          "components": {
+            "tfidf": 0.0692726,
+            "name_overlap": 0.0,
+            "code_overlap": 0.5,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "40"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "elcb",
+      "expected_id": "P-0026",
+      "top1_id": null,
+      "top5_ids": [],
+      "expected_rank": null,
+      "ranked_ids": [],
+      "status": "no_results",
+      "decision_reason": "no_candidate_above_floor",
+      "selected_id": null,
+      "ranking": []
+    },
+    {
+      "query": "hard hat with vents",
+      "expected_id": "P-0049",
+      "top1_id": "P-0051",
+      "top5_ids": [
+        "P-0051"
+      ],
+      "expected_rank": null,
+      "ranked_ids": [
+        "P-0051"
+      ],
+      "status": "needs_clarification",
+      "decision_reason": "below_selection_threshold",
+      "selected_id": null,
+      "ranking": [
+        {
+          "id": "P-0051",
+          "code": "SFT-GOG-CLR",
+          "name": "Safety Goggles Clear",
+          "label": "Anti-fog polycarbonate safety goggles",
+          "score": 0.16090325,
+          "components": {
+            "tfidf": 0.20941463,
+            "name_overlap": 0.0,
+            "code_overlap": 0.0,
+            "token_overlap": 0.33333333,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "vents"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "rust loosener can",
+      "expected_id": "P-0055",
+      "top1_id": null,
+      "top5_ids": [],
+      "expected_rank": null,
+      "ranked_ids": [],
+      "status": "no_results",
+      "decision_reason": "no_candidate_above_floor",
+      "selected_id": null,
+      "ranking": []
+    },
+    {
+      "query": "disposable hand protection",
+      "expected_id": "P-0050",
+      "top1_id": "P-0029",
+      "top5_ids": [
+        "P-0029"
+      ],
+      "expected_rank": null,
+      "ranked_ids": [
+        "P-0029"
+      ],
+      "status": "needs_clarification",
+      "decision_reason": "below_selection_threshold",
+      "selected_id": null,
+      "ranking": [
+        {
+          "id": "P-0029",
+          "code": "SPD-T2-40KA",
+          "name": "Surge Protection Device Type 2 40kA",
+          "label": "Type 2 surge arrester for distribution boards",
+          "score": 0.25025765,
+          "components": {
+            "tfidf": 0.18575774,
+            "name_overlap": 0.33333333,
+            "code_overlap": 0.0,
+            "token_overlap": 0.33333333,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "protection"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "fluorescent worker jacket",
+      "expected_id": "P-0052",
+      "top1_id": null,
+      "top5_ids": [],
+      "expected_rank": null,
+      "ranked_ids": [],
+      "status": "no_results",
+      "decision_reason": "no_candidate_above_floor",
+      "selected_id": null,
+      "ranking": []
+    },
+    {
+      "query": "spike arrestor for switchboard",
+      "expected_id": "P-0029",
+      "top1_id": null,
+      "top5_ids": [],
+      "expected_rank": null,
+      "ranked_ids": [],
+      "status": "no_results",
+      "decision_reason": "no_candidate_above_floor",
+      "selected_id": null,
+      "ranking": []
+    },
+    {
+      "query": "dynabolt",
+      "expected_id": "P-0007",
+      "top1_id": null,
+      "top5_ids": [],
+      "expected_rank": null,
+      "ranked_ids": [],
+      "status": "no_results",
+      "decision_reason": "no_candidate_above_floor",
+      "selected_id": null,
+      "ranking": []
+    },
+    {
+      "query": "tape measure 5m",
+      "expected_id": "P-0041",
+      "top1_id": "P-0041",
+      "top5_ids": [
+        "P-0041",
+        "P-0057",
+        "P-0005",
+        "P-0009",
+        "P-0001"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0041",
+        "P-0057",
+        "P-0005",
+        "P-0009",
+        "P-0001",
+        "P-0004",
+        "P-0003",
+        "P-0006",
+        "P-0002"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0041",
+      "ranking": [
+        {
+          "id": "P-0041",
+          "code": "HT-TAPE-5M",
+          "name": "Measuring Tape 5m",
+          "label": "Five metre steel measuring tape with auto lock and belt clip.",
+          "score": 0.61685896,
+          "components": {
+            "tfidf": 0.3707977,
+            "name_overlap": 0.75,
+            "code_overlap": 0.75,
+            "token_overlap": 0.75,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "5",
+            "m",
+            "tape"
+          ]
+        },
+        {
+          "id": "P-0057",
+          "code": "ADH-TAPE-PVC",
+          "name": "PVC Insulation Tape",
+          "label": "Flame retardant PVC electrical insulation tape",
+          "score": 0.25350733,
+          "components": {
+            "tfidf": 0.11890519,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.5,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "m",
+            "tape"
+          ]
+        },
+        {
+          "id": "P-0005",
+          "code": "FST-WS-M12",
+          "name": "Flat Washer M12",
+          "label": "Zinc-plated flat washer",
+          "score": 0.16746035,
+          "components": {
+            "tfidf": 0.03880077,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "m"
+          ]
+        },
+        {
+          "id": "P-0009",
+          "code": "FST-HB-M16X80",
+          "name": "Hex Bolt M16 x 80mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt for heavy bracketry.",
+          "score": 0.1664871,
+          "components": {
+            "tfidf": 0.036638,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "m"
+          ]
+        },
+        {
+          "id": "P-0001",
+          "code": "FST-HB-M12X50",
+          "name": "Hex Bolt M12 x 50mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt",
+          "score": 0.16631194,
+          "components": {
+            "tfidf": 0.03624875,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "m"
+          ]
+        },
+        {
+          "id": "P-0004",
+          "code": "FST-HN-M12",
+          "name": "Hex Nut M12",
+          "label": "Grade 8 zinc-plated hexagon nut to suit M12 coarse thread.",
+          "score": 0.1662831,
+          "components": {
+            "tfidf": 0.03618466,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "m"
+          ]
+        },
+        {
+          "id": "P-0003",
+          "code": "FST-HB-M10X40",
+          "name": "Hex Bolt M10 x 40mm",
+          "label": "Grade 8.8 zinc-plated hexagon head bolt",
+          "score": 0.16600388,
+          "components": {
+            "tfidf": 0.03556418,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "m"
+          ]
+        },
+        {
+          "id": "P-0006",
+          "code": "FST-SS-M8X25",
+          "name": "Socket Screw M8 x 25mm",
+          "label": "Black oxide socket cap head screw",
+          "score": 0.16583879,
+          "components": {
+            "tfidf": 0.03519731,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "m"
+          ]
+        },
+        {
+          "id": "P-0002",
+          "code": "FST-HB-M12X50-HD",
+          "name": "Hex Bolt M12 x 50mm HD",
+          "label": "Hot-dip galvanised heavy-duty hexagon head bolt for outdoor structural use.",
+          "score": 0.16392667,
+          "components": {
+            "tfidf": 0.03094816,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "m"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "8 way distribution board",
+      "expected_id": "P-0028",
+      "top1_id": "P-0028",
+      "top5_ids": [
+        "P-0028",
+        "P-0006",
+        "P-0038"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0028",
+        "P-0006",
+        "P-0038"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0028",
+      "ranking": [
+        {
+          "id": "P-0028",
+          "code": "DB-8W-SPN",
+          "name": "Distribution Board 8 Way SPN",
+          "label": "Eight way single phase and neutral distribution board",
+          "score": 0.67811304,
+          "components": {
+            "tfidf": 0.34025121,
+            "name_overlap": 1.0,
+            "code_overlap": 0.25,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "8",
+            "board",
+            "distribution",
+            "way"
+          ]
+        },
+        {
+          "id": "P-0006",
+          "code": "FST-SS-M8X25",
+          "name": "Socket Screw M8 x 25mm",
+          "label": "Black oxide socket cap head screw",
+          "score": 0.17468973,
+          "components": {
+            "tfidf": 0.05486608,
+            "name_overlap": 0.25,
+            "code_overlap": 0.25,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "8"
+          ]
+        },
+        {
+          "id": "P-0038",
+          "code": "HT-SPN-SET",
+          "name": "Spanner Set 8-24mm",
+          "label": "Fourteen piece combination spanner set in roll pouch.",
+          "score": 0.1512554,
+          "components": {
+            "tfidf": 0.05834533,
+            "name_overlap": 0.25,
+            "code_overlap": 0.0,
+            "token_overlap": 0.25,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "steel toe boots size 7",
+      "expected_id": "P-0053",
+      "top1_id": "P-0053",
+      "top5_ids": [
+        "P-0053"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0053"
+      ],
+      "status": "selected",
+      "decision_reason": "threshold_and_lead_met",
+      "selected_id": "P-0053",
+      "ranking": [
+        {
+          "id": "P-0053",
+          "code": "SFT-BOT-S7",
+          "name": "Safety Boots Size 7",
+          "label": "Steel toe cap safety boots",
+          "score": 0.63311305,
+          "components": {
+            "tfidf": 0.518029,
+            "name_overlap": 0.6,
+            "code_overlap": 0.2,
+            "token_overlap": 1.0,
+            "exact_name": 0.0,
+            "exact_code": 0.0,
+            "exact_id": 0.0
+          },
+          "matched_tokens": [
+            "7",
+            "boots",
+            "size",
+            "steel",
+            "toe"
+          ]
+        }
+      ]
+    }
+  ]
+}
