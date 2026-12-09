@@ -79,6 +79,7 @@ def configured_model(provider: str, model_name: str | None = None) -> BaseChatMo
             base_url=os.getenv("DEEPSEEK_BASE_URL") or "https://api.deepseek.com",
             extra_body={"thinking": {"type": "disabled"}},
             use_responses_api=False,
+            temperature=0,
             **settings,
         )
 

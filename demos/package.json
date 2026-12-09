@@ -1,0 +1,13 @@
+{
+  "name": "sudu-catalog-demos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "render": "node scripts/render.mjs"
+  },
+  "devDependencies": {
+    "gsap": "3.15.0",
+    "hyperframes": "0.9.28"
+  }
+}
