@@ -1,0 +1,93 @@
+@font-face { font-family: 'Catalog Serif'; src: url('assets/EBGaramond-700.woff2'); font-weight: 700; }
+@font-face { font-family: 'Catalog Sans'; src: url('assets/Inter-400.woff2'); font-weight: 400; }
+@font-face { font-family: 'Catalog Sans'; src: url('assets/Inter-700.woff2'); font-weight: 700; }
+@font-face { font-family: 'Catalog Mono'; src: url('assets/JetBrainsMono-400.woff2'); font-weight: 400; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; background: #fffdf8; }
+.mount { position: absolute; inset: 0; }
+.scene {
+  position: absolute;
+  inset: 0;
+  background: #fffdf8;
+  color: #082d3f;
+  font: 28px 'Catalog Sans', sans-serif;
+}
+.masthead {
+  position: absolute;
+  top: 78px;
+  left: 96px;
+  right: 96px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 19px;
+  border-bottom: 2px solid #cbd9d4;
+}
+.collection { font-weight: 700; }
+.chapter, .terminal-label, .step, .run-meta {
+  font-family: 'Catalog Mono', monospace;
+  font-size: 24px;
+}
+.chapter { color: #08736f; }
+.heading {
+  position: absolute;
+  top: 146px;
+  left: 96px;
+  right: 96px;
+  margin: 0;
+  font: 700 78px/1.04 'Catalog Serif', serif;
+  letter-spacing: -1.5px;
+}
+.evidence {
+  position: absolute;
+  inset: 270px 96px 192px;
+  display: grid;
+  grid-template-columns: 1228px 1fr;
+  grid-template-rows: minmax(0, 1fr);
+  column-gap: 44px;
+}
+.terminal {
+  width: 100%;
+  height: 100%;
+  padding: 25px 31px;
+  border-radius: 18px;
+  background: #082d3f;
+  color: #f0f6f3;
+}
+.terminal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #4f6d72;
+  color: #b9d5ce;
+}
+.transcript {
+  margin: 20px 0 0;
+  font: 25px/1.28 'Catalog Mono', monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.prompt { color: #91e1cc; }
+.ellipsis { color: #b9d5ce; }
+.focus { color: #91e1cc; }
+.reading {
+  align-self: start;
+  border-top: 4px solid #087c79;
+  padding-top: 27px;
+}
+.step { margin: 0 0 23px; color: #08736f; }
+.reading h2 { margin: 0 0 15px; font: 700 55px/1.01 'Catalog Serif', serif; }
+.reading p:last-child { margin: 0; font-size: 29px; line-height: 1.32; color: #34545b; }
+.footer {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 920px;
+  border-top: 2px solid #cbd9d4;
+  padding-top: 25px;
+}
+.caption { margin: 0; font-size: 30px; line-height: 1.2; }
+.progress { position: absolute; left: 0; right: 0; top: -2px; height: 3px; }
+.progress span { display: block; width: 100%; height: 100%; background: #087c79; transform-origin: left; }

@@ -1,0 +1,26 @@
+{
+  "title": "Error and state readback",
+  "beats": [
+    {
+      "seconds": 14, "run": "cli", "ranges": [[20, 20], [22, 22], [24, 29]], "focus": [26, 27, 29],
+      "heading": "Read the initial shortlist",
+      "proof": "MYR 16.40",
+      "note": "The first read records both product IDs and the saved quantities of seven and three.",
+      "caption": "This is the saved shortlist before the invalid request."
+    },
+    {
+      "seconds": 14, "run": "cli", "ranges": [[31, 33]], "focus": [31], "command": false,
+      "heading": "Decline the negative quantity",
+      "proof": "Positive quantities only",
+      "note": "The assistant explains the constraint and asks what the clerk intended. This turn makes no add tool call.",
+      "caption": "The clerk asks to add minus four."
+    },
+    {
+      "seconds": 14, "run": "cli", "ranges": [[35, 35], [37, 37], [39, 44]], "focus": [41, 42, 44], "command": false,
+      "heading": "Read the shortlist again",
+      "proof": "Same saved order",
+      "note": "The second read shows the same product IDs, quantities, and MYR 16.40 total.",
+      "caption": "The declined addition leaves the shortlist unchanged."
+    }
+  ]
+}

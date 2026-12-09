@@ -1,0 +1,26 @@
+{
+  "title": "Lookup and disambiguation",
+  "beats": [
+    {
+      "seconds": 8, "run": "cli", "ranges": [[3, 5]],
+      "heading": "Find the right cable gland",
+      "proof": "One shared name",
+      "note": "The clerk asks for the matching product IDs, materials, and unit prices.",
+      "caption": "The name and size leave the material open."
+    },
+    {
+      "seconds": 21, "run": "cli", "ranges": [[5, 5], [7, 7], [9, 16]], "focus": [13, 14], "command": false,
+      "heading": "Ask the clerk to choose",
+      "proof": "Brass or nylon?",
+      "note": "Both options have a PG16 thread. The assistant surfaces distinct product IDs and prices.",
+      "caption": "The search returns options and waits for the clerk’s selection."
+    },
+    {
+      "seconds": 23, "run": "cli", "ranges": [[18, 18], [20, 20], [22, 31]], "focus": [24, 25, 30], "command": false,
+      "heading": "Retrieve the selected product",
+      "proof": "P-0018",
+      "note": "The detail call retrieves the brass gland, priced at MYR 1.55 with 350 units in stock.",
+      "caption": "The follow-up resolves the pending choice within the same session."
+    }
+  ]
+}

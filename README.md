@@ -46,7 +46,15 @@ The two PG16 glands differ by material. The shortlist updates once both batch li
 .\.venv\Scripts\python -m eval.run_eval --mode v2
 ```
 
-Use `--output path.json` to save a new replay. The [per-query comparison](eval/RESULTS.md) links to all three evidence files. The [write-up](WRITEUP.md) explains the scoring decision, starter behavior, and state safeguards. The [demo directory](demos/) contains the three recorded flows and the HyperFrames sources.
+Use `--output path.json` to save a new replay. The [per-query comparison](eval/RESULTS.md) links to all three evidence files. The [write-up](WRITEUP.md) explains the scoring decision, starter behavior, and state safeguards.
+
+## Watch the demos
+
+- [Clarify a product and retrieve its details](demos/ambiguity.mp4)
+- [Resolve a batch and merge a follow-up quantity](demos/batch-merge.mp4)
+- [Reject a negative quantity and read back the shortlist](demos/error-unchanged.mp4)
+
+The [combined cut](demos/combined.mp4) covers all three flows. The [HyperFrames sources and capture instructions](demos/README.md) reproduce the edits from the recorded CLI sessions.
 
 ## Code map
 

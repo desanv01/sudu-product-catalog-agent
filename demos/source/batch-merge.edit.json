@@ -1,0 +1,33 @@
+{
+  "title": "Batch addition and merge",
+  "beats": [
+    {
+      "seconds": 16, "run": "cli", "ranges": [[5, 5], [7, 7], [9, 12]], "focus": [11, 12],
+      "heading": "Add two products in one request",
+      "proof": "Two requested lines",
+      "note": "The clerk asks for five PG16 glands and three bolts. The gland material needs a choice.",
+      "caption": "The original quantities travel together through the batch."
+    },
+    {
+      "seconds": 15, "run": "cli", "ranges": [[16, 16], [18, 18], [20, 20]], "focus": [20], "command": false,
+      "heading": "Read the shortlist while the batch waits",
+      "proof": "0 saved lines",
+      "note": "The readback shows an empty shortlist while the assistant waits for the clerk to select a gland.",
+      "caption": "Neither line has been added yet."
+    },
+    {
+      "seconds": 23, "run": "cli", "ranges": [[27, 27], [29, 29], [31, 31], [39, 42]], "focus": [39, 40, 42], "command": false,
+      "heading": "Apply both resolved lines",
+      "proof": "MYR 13.30",
+      "note": "The brass selection resumes the original batch. The readback shows five glands and three bolts.",
+      "caption": "Both products appear in the shortlist after the ambiguity is resolved."
+    },
+    {
+      "seconds": 24, "run": "cli", "ranges": [[44, 44], [46, 46], [50, 50], [54, 57]], "focus": [54, 55, 57], "command": false,
+      "heading": "Merge the repeat addition",
+      "proof": "7 glands · 3 bolts",
+      "note": "Two more glands update the same product ID. The bolt quantity stays at three, and the total is MYR 16.40.",
+      "caption": "The merged shortlist still contains two product lines."
+    }
+  ]
+}
