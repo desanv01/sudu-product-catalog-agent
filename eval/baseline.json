@@ -1,0 +1,458 @@
+{
+  "mode": "baseline",
+  "sha256": {
+    "catalog/service.py": "1142959800d7f015db721505770db2dbb8e59cd422cea52d8b5edba15459e734",
+    "data/products.json": "9ca80e1e5c48bff839866b343a9400f66f459ae2481be95f865cb787fa2cbde1",
+    "eval/queries.json": "cb54994c9569b52b6e97a3aa3df9f58d5873fde0a37477b156586158effe3ea0"
+  },
+  "starter_probes": {
+    "product_count": 63,
+    "categories": [
+      "Adhesives & Sealants",
+      "Cables & Wiring",
+      "Circuit Protection",
+      "Electrical",
+      "Electricals",
+      "Fasteners",
+      "Hand Tools",
+      "Plumbing",
+      "Power Tools",
+      "Safety Equipment"
+    ],
+    "category_filter": {
+      "query": "cable",
+      "requested_category": "Fasteners",
+      "returned_categories": [
+        "Cables & Wiring"
+      ],
+      "returned_ids": [
+        "P-0017",
+        "P-0018",
+        "P-0019",
+        "P-0020",
+        "P-0021",
+        "P-0010",
+        "P-0011",
+        "P-0012",
+        "P-0013",
+        "P-0014"
+      ]
+    },
+    "leading_zero_id_lookups": {
+      "0090012": "0090012",
+      "0090013": "0090013"
+    },
+    "duplicate_names": {
+      "Cable Gland PG16": [
+        {
+          "id": "P-0017",
+          "code": "CBL-GLD-PG16",
+          "description": "Nylon cable gland, PG16 thread, IP68 when correctly torqued."
+        },
+        {
+          "id": "P-0018",
+          "code": "CBL-GLD-PG16-BR",
+          "description": "Brass cable gland, PG16 thread, nickel plated, IP68."
+        }
+      ]
+    },
+    "unknown_price_ids": [
+      "P-0053",
+      "0090012"
+    ],
+    "unknown_stock_ids": [
+      "P-0008"
+    ]
+  },
+  "summary": {
+    "queries": 20,
+    "top1_correct": 10,
+    "top5_correct": 12
+  },
+  "predictions": [
+    {
+      "query": "hex bolt m12 50",
+      "expected_id": "P-0001",
+      "top1_id": "P-0001",
+      "top5_ids": [
+        "P-0001",
+        "P-0002",
+        "P-0003",
+        "P-0004",
+        "P-0009"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0001",
+        "P-0002",
+        "P-0003",
+        "P-0004",
+        "P-0009",
+        "P-0005",
+        "P-0006",
+        "P-0007",
+        "P-0061"
+      ]
+    },
+    {
+      "query": "FST-HB-M12X50",
+      "expected_id": "P-0001",
+      "top1_id": "P-0001",
+      "top5_ids": [
+        "P-0001",
+        "P-0002",
+        "P-0003",
+        "P-0009",
+        "P-0004"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0001",
+        "P-0002",
+        "P-0003",
+        "P-0009",
+        "P-0004",
+        "P-0005",
+        "P-0006",
+        "P-0007",
+        "P-0008"
+      ]
+    },
+    {
+      "query": "18 watt led panel",
+      "expected_id": "P-0032",
+      "top1_id": "P-0032",
+      "top5_ids": [
+        "P-0032",
+        "P-0033",
+        "P-0014",
+        "P-0044",
+        "P-0045"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0032",
+        "P-0033",
+        "P-0014",
+        "P-0044",
+        "P-0045",
+        "P-0046"
+      ]
+    },
+    {
+      "query": "heavy duty galvanised hex bolt m12",
+      "expected_id": "P-0002",
+      "top1_id": "P-0002",
+      "top5_ids": [
+        "P-0002",
+        "P-0001",
+        "P-0009",
+        "P-0003",
+        "P-0004"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0002",
+        "P-0001",
+        "P-0009",
+        "P-0003",
+        "P-0004",
+        "P-0005",
+        "P-0006",
+        "P-0007"
+      ]
+    },
+    {
+      "query": "CBL-PVC-25",
+      "expected_id": "P-0011",
+      "top1_id": "P-0011",
+      "top5_ids": [
+        "P-0011",
+        "P-0012",
+        "P-0020",
+        "P-0010",
+        "P-0014"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0011",
+        "P-0012",
+        "P-0020",
+        "P-0010",
+        "P-0014",
+        "P-0021",
+        "P-0058",
+        "P-0059",
+        "P-0013",
+        "P-0015",
+        "P-0016",
+        "P-0017",
+        "P-0018",
+        "P-0019",
+        "P-0022",
+        "P-0057"
+      ]
+    },
+    {
+      "query": "mcb 63 amp c curve",
+      "expected_id": "P-0024",
+      "top1_id": "P-0024",
+      "top5_ids": [
+        "P-0024",
+        "P-0023",
+        "P-0025",
+        "P-0028",
+        "0090012"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0024",
+        "P-0023",
+        "P-0025",
+        "P-0028",
+        "0090012",
+        "P-0026",
+        "P-0027",
+        "P-0030",
+        "P-0031"
+      ]
+    },
+    {
+      "query": "armoured cable 6mm",
+      "expected_id": "P-0022",
+      "top1_id": "P-0013",
+      "top5_ids": [
+        "P-0013",
+        "P-0022",
+        "P-0010",
+        "P-0011",
+        "P-0012"
+      ],
+      "expected_rank": 2,
+      "ranked_ids": [
+        "P-0013",
+        "P-0022",
+        "P-0010",
+        "P-0011",
+        "P-0012",
+        "P-0014",
+        "P-0015",
+        "P-0016",
+        "P-0017",
+        "P-0018",
+        "P-0019",
+        "P-0020",
+        "P-0021"
+      ]
+    },
+    {
+      "query": "brass cable gland pg16",
+      "expected_id": "P-0018",
+      "top1_id": "P-0018",
+      "top5_ids": [
+        "P-0018",
+        "P-0017",
+        "P-0010",
+        "P-0011",
+        "P-0012"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0018",
+        "P-0017",
+        "P-0010",
+        "P-0011",
+        "P-0012",
+        "P-0013",
+        "P-0014",
+        "P-0015",
+        "P-0016",
+        "P-0019",
+        "P-0020",
+        "P-0021",
+        "P-0022",
+        "P-0060",
+        "P-0061"
+      ]
+    },
+    {
+      "query": "TORQMAX",
+      "expected_id": "P-0043",
+      "top1_id": "P-0042",
+      "top5_ids": [
+        "P-0042",
+        "P-0043"
+      ],
+      "expected_rank": 2,
+      "ranked_ids": [
+        "P-0042",
+        "P-0043"
+      ]
+    },
+    {
+      "query": "wd40",
+      "expected_id": "P-0055",
+      "top1_id": null,
+      "top5_ids": [],
+      "expected_rank": null,
+      "ranked_ids": []
+    },
+    {
+      "query": "elcb",
+      "expected_id": "P-0026",
+      "top1_id": null,
+      "top5_ids": [],
+      "expected_rank": null,
+      "ranked_ids": []
+    },
+    {
+      "query": "hard hat with vents",
+      "expected_id": "P-0049",
+      "top1_id": "P-0016",
+      "top5_ids": [
+        "P-0016",
+        "P-0020",
+        "P-0028",
+        "P-0034",
+        "P-0041"
+      ],
+      "expected_rank": 10,
+      "ranked_ids": [
+        "P-0016",
+        "P-0020",
+        "P-0028",
+        "P-0034",
+        "P-0041",
+        "P-0045",
+        "P-0046",
+        "P-0047",
+        "P-0048",
+        "P-0049",
+        "P-0052",
+        "P-0053",
+        "P-0060",
+        "P-0061"
+      ]
+    },
+    {
+      "query": "rust loosener can",
+      "expected_id": "P-0055",
+      "top1_id": "P-0061",
+      "top5_ids": [
+        "P-0061"
+      ],
+      "expected_rank": null,
+      "ranked_ids": [
+        "P-0061"
+      ]
+    },
+    {
+      "query": "disposable hand protection",
+      "expected_id": "P-0050",
+      "top1_id": "P-0029",
+      "top5_ids": [
+        "P-0029"
+      ],
+      "expected_rank": null,
+      "ranked_ids": [
+        "P-0029"
+      ]
+    },
+    {
+      "query": "fluorescent worker jacket",
+      "expected_id": "P-0052",
+      "top1_id": null,
+      "top5_ids": [],
+      "expected_rank": null,
+      "ranked_ids": []
+    },
+    {
+      "query": "spike arrestor for switchboard",
+      "expected_id": "P-0029",
+      "top1_id": "P-0002",
+      "top5_ids": [
+        "P-0002",
+        "P-0007",
+        "P-0009",
+        "P-0012",
+        "P-0014"
+      ],
+      "expected_rank": 7,
+      "ranked_ids": [
+        "P-0002",
+        "P-0007",
+        "P-0009",
+        "P-0012",
+        "P-0014",
+        "P-0016",
+        "P-0029",
+        "P-0031",
+        "P-0061"
+      ]
+    },
+    {
+      "query": "dynabolt",
+      "expected_id": "P-0007",
+      "top1_id": null,
+      "top5_ids": [],
+      "expected_rank": null,
+      "ranked_ids": []
+    },
+    {
+      "query": "tape measure 5m",
+      "expected_id": "P-0041",
+      "top1_id": "P-0041",
+      "top5_ids": [
+        "P-0041",
+        "P-0052",
+        "P-0057"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0041",
+        "P-0052",
+        "P-0057"
+      ]
+    },
+    {
+      "query": "8 way distribution board",
+      "expected_id": "P-0028",
+      "top1_id": "P-0028",
+      "top5_ids": [
+        "P-0028",
+        "P-0004",
+        "P-0029",
+        "P-0038"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0028",
+        "P-0004",
+        "P-0029",
+        "P-0038"
+      ]
+    },
+    {
+      "query": "steel toe boots size 7",
+      "expected_id": "P-0053",
+      "top1_id": "P-0053",
+      "top5_ids": [
+        "P-0053",
+        "P-0013",
+        "P-0022",
+        "P-0027",
+        "P-0036"
+      ],
+      "expected_rank": 1,
+      "ranked_ids": [
+        "P-0053",
+        "P-0013",
+        "P-0022",
+        "P-0027",
+        "P-0036",
+        "P-0041",
+        "P-0061"
+      ]
+    }
+  ]
+}
